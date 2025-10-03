@@ -52,3 +52,4 @@ Paste the code above
 Open it in a browser
 
 ![image](https://github.com/supriyadhal/task-8-elivate-labs/blob/7953f40684e3174c119be8761ba9072f108dbb47/Screenshot%20(17).png)
+![image](https://github.com/supriyadhal/task-8-elivate-labs/blob/029fd03a938645724b495735b956d7846e185f64/Screenshot%20(15).png)
